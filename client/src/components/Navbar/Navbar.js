@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import './style.css';
 import { Link } from 'react-router-dom';
 
-const navbar = ()=>{
-    const user= null;
+const Navbar = ()=>{
+    const [user, setUser]= useState(JSON.parse(localStorage.getItem('profile')));	
+    console.log(user);
     return (
       <>
         <div className="nav">
@@ -24,4 +25,4 @@ const navbar = ()=>{
     );
 }
 
-export default navbar;
+export default Navbar;

@@ -3,9 +3,10 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0px 20px;
-    
+    padding: 5px 20px; 
+    height: 60px; /* Set a fixed height if needed */
 }
+
 
 h4 {
     color: aliceblue;
@@ -24,7 +25,7 @@ h4:hover {
 h3 {
     color: aliceblue;
     font-family: 'Segoe Script', cursive; 
-    font-size: 30px; /* Adjust size as needed */
+    font-size: 35px; /* Adjust size as needed */
     font-weight: normal; 
   
   }
